@@ -2,3 +2,4 @@ Name: Sergen
 University: PJATK
 Student ID: s35416
 "Department: Computer Science" 
+"Favorite Language: Python" 
